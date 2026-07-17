@@ -12,6 +12,7 @@ markers:
   - {type: variant, offset: 7, length: 1, content: 䟦, WYG: 宋趙明誠撰跋}
   - {type: substitution, offset: 7, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: punctuation, offset: 10, content: (, id: KR2n0013_krp_014-bkkpn1}
+  - {type: voice, offset: 10, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 11, content: ), id: KR2n0013_krp_014-bkkpn2}
   - {type: 'kr:newline', offset: 11, content: '
 
@@ -212,6 +213,7 @@ markers:
   - {type: indent, offset: 168, content: 　　　　, id: KR2n0013_krp_014-bkkind3}
   - {type: variant, offset: 171, length: 1, content: 鐡, WYG: 鐵}
   - {type: punctuation, offset: 174, content: (, id: KR2n0013_krp_014-bkkpn1}
+  - {type: voice, offset: 174, length: 51, name: note, id: n1}
   - {type: variant, offset: 177, length: 1, content: 類, SBCK: 􅀋}
   - {type: punctuation, offset: 186, content: /, id: KR2n0013_krp_014-bkkpn2}
   - {type: punctuation, offset: 198, content: ), id: KR2n0013_krp_014-bkkpn3}
@@ -530,6 +532,7 @@ markers:
       ', id: KR2n0013_krp_014-bkkkrnewl59}
   - {type: line-break, offset: 959, content: '', id: KR2n0013_SBCK_014-4b09}
   - {type: punctuation, offset: 966, content: (, id: KR2n0013_krp_014-bkkpn7}
+  - {type: voice, offset: 966, length: 23, name: note, id: n2}
   - {type: variant, offset: 970, length: 1, content: 類, SBCK: 􅀋}
   - {type: variant, offset: 973, length: 1, content: 盖, WYG: 蓋}
   - {type: substitution, offset: 973, original: 盖, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17353}}
@@ -1488,4 +1491,4 @@ markers:
 
       ', id: KR2n0013_krp_014-bkkkrnewl202}
   back: []
-hash: sha256:0ea008f56d490daf82d211e85097fe163256264d5600a2fc53679d2bf8b8802e
+hash: sha256:9e141adabd22d1d1cee874d505d482024dec9685a09777c31b3bf23129ceab36

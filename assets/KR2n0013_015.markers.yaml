@@ -15,6 +15,7 @@ markers:
   - {type: variant, offset: 7, length: 1, content: 䟦, WYG: 宋趙明誠撰跋}
   - {type: substitution, offset: 7, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: punctuation, offset: 10, content: (, id: KR2n0013_krp_015-bkkpn1}
+  - {type: voice, offset: 10, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 11, content: ), id: KR2n0013_krp_015-bkkpn2}
   - {type: 'kr:newline', offset: 11, content: '
 
@@ -362,6 +363,7 @@ markers:
       ', id: KR2n0013_krp_015-bkkkrnewl33}
   - {type: line-break, offset: 557, content: '', id: KR2n0013_SBCK_015-3b05}
   - {type: punctuation, offset: 558, content: (, id: KR2n0013_krp_015-bkkpn1}
+  - {type: voice, offset: 558, length: 40, name: note, id: n1}
   - {type: variant, offset: 565, length: 1, content: 所, SBCK: 􅀁}
   - {type: variant, offset: 566, length: 1, content: 蔵, WYG: 藏}
   - {type: substitution, offset: 566, original: 蔵, replacement: 藏, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20703}}
@@ -691,6 +693,7 @@ markers:
       ', id: KR2n0013_krp_015-bkkkrnewl78}
   - {type: line-break, offset: 1359, content: '', id: KR2n0013_SBCK_015-5b06}
   - {type: punctuation, offset: 1368, content: (, id: KR2n0013_krp_015-bkkpn4}
+  - {type: voice, offset: 1368, length: 4, name: note, id: n2}
   - {type: variant, offset: 1369, length: 1, content: 闕, SBCK: 􅆣}
   - {type: punctuation, offset: 1370, content: /, id: KR2n0013_krp_015-bkkpn5}
   - {type: variant, offset: 1370, length: 1, content: 二, WYG: 一}
@@ -708,6 +711,7 @@ markers:
   - {type: variant, offset: 1397, length: 1, content: 胤, SBCK: 􅉙}
   - {type: variant, offset: 1397, length: 1, content: 胤, WYG: 𦙍}
   - {type: punctuation, offset: 1400, content: (, id: KR2n0013_krp_015-bkkpn7}
+  - {type: voice, offset: 1400, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 1402, content: /, id: KR2n0013_krp_015-bkkpn8}
   - {type: punctuation, offset: 1404, content: ), id: KR2n0013_krp_015-bkkpn9}
   - {type: substitution, offset: 1404, original: 懐, replacement: 懷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20626}}
@@ -821,6 +825,7 @@ markers:
       ', id: KR2n0013_krp_015-bkkkrnewl96}
   - {type: line-break, offset: 1673, content: '', id: KR2n0013_SBCK_015-6b02}
   - {type: punctuation, offset: 1679, content: (, id: KR2n0013_krp_015-bkkpn10}
+  - {type: voice, offset: 1679, length: 5, name: note, id: n4}
   - {type: punctuation, offset: 1682, content: /, id: KR2n0013_krp_015-bkkpn11}
   - {type: variant, offset: 1683, length: 1, content: 㓕, WYG: 滅}
   - {type: substitution, offset: 1683, original: 㓕, replacement: 滅, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19692}}
@@ -1447,6 +1452,7 @@ markers:
   - {type: substitution, offset: 3234, original: 与, replacement: 與, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16170}}
   - {type: variant, offset: 3235, length: 1, content: 椘, WYG: 楚}
   - {type: punctuation, offset: 3239, content: (, id: KR2n0013_krp_015-bkkpn13}
+  - {type: voice, offset: 3239, length: 4, name: note, id: n5}
   - {type: punctuation, offset: 3241, content: /, id: KR2n0013_krp_015-bkkpn14}
   - {type: punctuation, offset: 3243, content: ), id: KR2n0013_krp_015-bkkpn15}
   - {type: 'kr:newline', offset: 3253, content: '
@@ -1539,4 +1545,4 @@ markers:
 
       ', id: KR2n0013_krp_015-bkkkrnewl202}
   back: []
-hash: sha256:c2529eda6ca97d41a692b428790b2e544a6b652a26d4060dd5f711ce196d2775
+hash: sha256:e9f53cb79bdff7609e26f2a56d131d9be08bf2ed23e8844c49f3db1e6e3e424e

@@ -15,6 +15,7 @@ markers:
   - {type: variant, offset: 8, length: 1, content: 䟦, WYG: 宋趙明誠撰跋}
   - {type: substitution, offset: 8, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: punctuation, offset: 12, content: (, id: KR2n0013_krp_023-bkkpn1}
+  - {type: voice, offset: 12, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 13, content: ), id: KR2n0013_krp_023-bkkpn2}
   - {type: 'kr:newline', offset: 13, content: '
 
@@ -1758,6 +1759,7 @@ markers:
   - {type: line-break, offset: 3550, content: '', id: KR2n0013_SBCK_023-11b08}
   - {type: punctuation, offset: 3550, content: (, id: KR2n0013_krp_023-bkkpn1}
   - {type: variant, offset: 3550, length: 21, content: 癸未冬甚煖十二月十九日乍作風霰頗烈抄畢是卷, WYG: ''}
+  - {type: voice, offset: 3550, length: 21, name: note, id: n1}
   - {type: substitution, offset: 3554, original: 煖, replacement: 暖, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17589}}
   - {type: punctuation, offset: 3566, content: /, id: KR2n0013_krp_023-bkkpn2}
   - {type: punctuation, offset: 3568, content: /, id: KR2n0013_krp_023-bkkpn3}
@@ -1766,4 +1768,4 @@ markers:
 
       ', id: KR2n0013_krp_023-bkkkrnewl212}
   back: []
-hash: sha256:0bbc5bca853fb04df0a525b5ab5999d1d7095ac6323b546f660aa2e8a53eec15
+hash: sha256:91ddfbc12030dc05d3d0bff40f7b711fa91ccb19e0dfae88b12128988ce8b426

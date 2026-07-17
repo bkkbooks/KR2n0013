@@ -12,6 +12,7 @@ markers:
   - {type: variant, offset: 7, length: 1, content: 䟦, WYG: 宋趙明誠撰跋}
   - {type: substitution, offset: 7, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: punctuation, offset: 10, content: (, id: KR2n0013_krp_018-bkkpn1}
+  - {type: voice, offset: 10, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 11, content: ), id: KR2n0013_krp_018-bkkpn2}
   - {type: 'kr:newline', offset: 11, content: '
 
@@ -595,6 +596,7 @@ markers:
   - {type: variant, offset: 1065, length: 1, content: 國, SBCK: 􅀦}
   - {type: variant, offset: 1073, length: 1, content: 郎, SBCK: 􅀰}
   - {type: punctuation, offset: 1076, content: (, id: KR2n0013_krp_018-bkkpn1}
+  - {type: voice, offset: 1076, length: 5, name: note, id: n1}
   - {type: variant, offset: 1078, length: 1, content: 阙, WYG: 闕}
   - {type: substitution, offset: 1078, original: 阙, replacement: 闕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18596}}
   - {type: punctuation, offset: 1079, content: /, id: KR2n0013_krp_018-bkkpn2}
@@ -1083,6 +1085,7 @@ markers:
   - {type: variant, offset: 2263, length: 1, content: 錄, WYG: 録}
   - {type: substitution, offset: 2263, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
   - {type: punctuation, offset: 2275, content: (, id: KR2n0013_krp_018-bkkpn4}
+  - {type: voice, offset: 2275, length: 6, name: note, id: n2}
   - {type: substitution, offset: 2277, original: 懐, replacement: 懷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20626}}
   - {type: punctuation, offset: 2278, content: /, id: KR2n0013_krp_018-bkkpn5}
   - {type: punctuation, offset: 2281, content: ), id: KR2n0013_krp_018-bkkpn6}
@@ -1405,4 +1408,4 @@ markers:
 
       ', id: KR2n0013_krp_018-bkkkrnewl190}
   back: []
-hash: sha256:a74cbbd2e257014b48124dac7b7ad970418acd81b498b9ae196a5377f325f76d
+hash: sha256:e818738f21b5a7fffdb8025f825ab511c84ac8d00e4818a33605d76f9b777f8b

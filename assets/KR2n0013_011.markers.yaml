@@ -94,6 +94,7 @@ markers:
   - {type: substitution, offset: 108, original: 噐, replacement: 器, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19686}}
   - {type: variant, offset: 111, length: 1, content: 苐, WYG: 第}
   - {type: punctuation, offset: 113, content: (, id: KR2n0013_krp_011-bkkpn25}
+  - {type: 'voice:problem', offset: 113, length: 0, id: KR2n0013_bkk_011-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 113}
   - {type: variant, offset: 116, length: 1, content: 鼎, SBCK: 􅂦}
   - {type: punctuation, offset: 118, content: /, id: KR2n0013_krp_011-bkkpn26}
   - {type: variant, offset: 119, length: 1, content: 媍, WYG: 㜏}
@@ -106,6 +107,7 @@ markers:
       ', id: KR2n0013_krp_011-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR2n0013_SBCK_011-1a09}
   - {type: indent, offset: 0, content: 　　, id: KR2n0013_krp_011-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR2n0013_bkk_011-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: variant, offset: 4, length: 1, content: 苐, WYG: 第}
   - {type: 'kr:newline', offset: 6, content: '
 
@@ -1149,4 +1151,4 @@ markers:
 
       ', id: KR2n0013_krp_011-bkkkrnewl137}
   back: []
-hash: sha256:c99c1c31dfd8732c2d858554f0b03ca7c2e32cc719d82f5aa7fe0c39c2c8f7f2
+hash: sha256:233285b1a4657bda5e3876f01266dd33a1727a4caa3b2cb0df99af299f332a9e

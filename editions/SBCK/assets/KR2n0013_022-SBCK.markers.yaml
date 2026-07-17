@@ -8,6 +8,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR2n0013_SBCK_022-1a01}
   - {type: indent, offset: 8, content: 　, id: KR2n0013_SBCK_022-bkkind1}
   - {type: punctuation, offset: 12, content: (, id: KR2n0013_SBCK_022-bkkpn1}
+  - {type: voice, offset: 12, length: 7, name: note, id: n1}
   - {type: punctuation, offset: 14, content: /, id: KR2n0013_SBCK_022-bkkpn2}
   - {type: punctuation, offset: 16, content: /, id: KR2n0013_SBCK_022-bkkpn3}
   - {type: punctuation, offset: 18, content: /, id: KR2n0013_SBCK_022-bkkpn4}
@@ -546,6 +547,7 @@ markers:
       ', id: KR2n0013_SBCK_022-bkkkrnewl96}
   - {type: line-break, offset: 1605, content: '', id: KR2n0013_SBCK_022-6b10}
   - {type: punctuation, offset: 1618, content: (, id: KR2n0013_SBCK_022-bkkpn1}
+  - {type: voice, offset: 1618, length: 16, name: note, id: n1}
   - {type: punctuation, offset: 1626, content: /, id: KR2n0013_SBCK_022-bkkpn2}
   - {type: punctuation, offset: 1634, content: ), id: KR2n0013_SBCK_022-bkkpn3}
   - {type: 'kr:newline', offset: 1634, content: '
@@ -1018,6 +1020,7 @@ markers:
       ', id: KR2n0013_SBCK_022-bkkkrnewl209}
   - {type: line-break, offset: 3466, content: '', id: KR2n0013_SBCK_022-12a02}
   - {type: punctuation, offset: 3469, content: (, id: KR2n0013_SBCK_022-bkkpn4}
+  - {type: voice, offset: 3469, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 3471, content: /, id: KR2n0013_SBCK_022-bkkpn5}
   - {type: punctuation, offset: 3473, content: ), id: KR2n0013_SBCK_022-bkkpn6}
   - {type: 'kr:newline', offset: 3490, content: '
@@ -1124,6 +1127,7 @@ markers:
       ', id: KR2n0013_SBCK_022-bkkkrnewl234}
   - {type: line-break, offset: 3885, content: '', id: KR2n0013_SBCK_022-13a05}
   - {type: punctuation, offset: 3885, content: (, id: KR2n0013_SBCK_022-bkkpn7}
+  - {type: voice, offset: 3885, length: 25, name: note, id: n3}
   - {type: punctuation, offset: 3907, content: /, id: KR2n0013_SBCK_022-bkkpn8}
   - {type: punctuation, offset: 3910, content: ), id: KR2n0013_SBCK_022-bkkpn9}
   - {type: 'kr:newline', offset: 3910, content: '
@@ -1134,4 +1138,4 @@ markers:
 
       ', id: KR2n0013_SBCK_022-bkkkrnewl236}
   back: []
-hash: sha256:9521350d3f3244dbde54133ed1fc03fb19b7bdc4aa38951e6e2c91e34dc39141
+hash: sha256:82cc671593b77f101070b8eda80317e1bf6d2161e303fa7d56448648c15f0ece

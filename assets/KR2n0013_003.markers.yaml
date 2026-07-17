@@ -2088,6 +2088,7 @@ markers:
   - {type: variant, offset: 4219, length: 1, content: 苐, WYG: 第}
   - {type: variant, offset: 4225, length: 1, content: 刾, WYG: 刺}
   - {type: punctuation, offset: 4232, content: (, id: KR2n0013_krp_003-bkkpn474}
+  - {type: 'voice:problem', offset: 4232, length: 0, id: KR2n0013_bkk_003-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 4232}
   - {type: punctuation, offset: 4239, content: /, id: KR2n0013_krp_003-bkkpn475}
   body:
   - {type: punctuation, offset: 0, content: ), id: KR2n0013_krp_003-bkkpn1}
@@ -2103,6 +2104,7 @@ markers:
       ', id: KR2n0013_krp_003-bkkkrnewl3}
   - {type: line-break, offset: 0, content: '', id: KR2n0013_SBCK_003-12a01}
   - {type: indent, offset: 0, content: 　, id: KR2n0013_krp_003-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR2n0013_bkk_003-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: variant, offset: 2, length: 0, content: '', WYG: 録卷三欽定四庫全書金石}
   - {type: page-break, offset: 2, content: '', id: KR2n0013_WYG_004-1a, image: WYG0681/WYG0681-0171a.png}
   - {type: substitution, offset: 2, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20840}}
@@ -2115,4 +2117,4 @@ markers:
 
       ', id: KR2n0013_krp_003-bkkkrnewl5}
   back: []
-hash: sha256:da4cafaf6225d8f63d7cd25a4205b94e96a719e53780680caf3bdfc64cbf39ca
+hash: sha256:2e7d3b71207a4980f9a3bb3733389437ecac724e803ca1a14481866836e80bca

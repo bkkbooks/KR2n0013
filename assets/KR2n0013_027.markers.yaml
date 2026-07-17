@@ -16,6 +16,7 @@ markers:
   - {type: variant, offset: 8, length: 1, content: 䟦, WYG: 宋趙明誠撰跋}
   - {type: substitution, offset: 8, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: punctuation, offset: 12, content: (, id: KR2n0013_krp_027-bkkpn1}
+  - {type: voice, offset: 12, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 13, content: ), id: KR2n0013_krp_027-bkkpn2}
   - {type: 'kr:newline', offset: 13, content: '
 
@@ -1532,4 +1533,4 @@ markers:
 
       ', id: KR2n0013_krp_027-bkkkrnewl187}
   back: []
-hash: sha256:6716180aeaebdf7362ae2e55c5e1d83a267adafabcb435bdbb80ffb199324551
+hash: sha256:48fdc347253df7ef1112424321bdf23ae0e4e6c143691fa5a3eb9d9477d995f0

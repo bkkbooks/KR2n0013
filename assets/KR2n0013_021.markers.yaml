@@ -13,6 +13,7 @@ markers:
   - {type: variant, offset: 8, length: 1, content: 䟦, WYG: 宋趙明誠撰跋}
   - {type: substitution, offset: 8, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: punctuation, offset: 12, content: (, id: KR2n0013_krp_021-bkkpn1}
+  - {type: voice, offset: 12, length: 5, name: note, id: n1}
   - {type: punctuation, offset: 14, content: /, id: KR2n0013_krp_021-bkkpn2}
   - {type: punctuation, offset: 15, content: /, id: KR2n0013_krp_021-bkkpn3}
   - {type: variant, offset: 15, length: 2, content: 東魏, WYG: ''}
@@ -556,6 +557,7 @@ markers:
   - {type: variant, offset: 1015, length: 1, content: 國, SBCK: 􅀦}
   - {type: substitution, offset: 1018, original: 鉅, replacement: 巨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16200}}
   - {type: punctuation, offset: 1021, content: (, id: KR2n0013_krp_021-bkkpn1}
+  - {type: voice, offset: 1021, length: 23, name: note, id: n1}
   - {type: punctuation, offset: 1024, content: /, id: KR2n0013_krp_021-bkkpn2}
   - {type: variant, offset: 1025, length: 1, content: 磾, WYG: 殫}
   - {type: punctuation, offset: 1027, content: ), id: KR2n0013_krp_021-bkkpn3}
@@ -1391,4 +1393,4 @@ markers:
 
       ', id: KR2n0013_krp_021-bkkkrnewl186}
   back: []
-hash: sha256:6e3bf02640e695280386c720be5bd753aa34dafcb8e529b532df84d6778aa12c
+hash: sha256:81a29adb153c0c1d75a7a498f3de7bbf56c85f69ab4c9729e5cb04e4dd95cc2f

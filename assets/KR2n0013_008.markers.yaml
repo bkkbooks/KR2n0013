@@ -574,6 +574,7 @@ markers:
   - {type: variant, offset: 1020, length: 1, content: 苐, WYG: 第}
   - {type: variant, offset: 1033, length: 1, content: 督, SBCK: 􅇂}
   - {type: punctuation, offset: 1038, content: (, id: KR2n0013_krp_008-bkkpn147}
+  - {type: 'voice:problem', offset: 1038, length: 0, id: KR2n0013_bkk_008-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 1038}
   - {type: punctuation, offset: 1041, content: /, id: KR2n0013_krp_008-bkkpn148}
   body:
   - {type: punctuation, offset: 0, content: ), id: KR2n0013_krp_008-bkkpn1}
@@ -582,6 +583,7 @@ markers:
       ', id: KR2n0013_krp_008-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR2n0013_SBCK_008-3b09}
   - {type: indent, offset: 0, content: 　, id: KR2n0013_krp_008-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR2n0013_bkk_008-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: punctuation, offset: 1, content: (, id: KR2n0013_krp_008-bkkpn2}
   - {type: variant, offset: 9, length: 1, content: 暦, WYG: 厯}
   - {type: substitution, offset: 9, original: 暦, replacement: 曆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20783}}
@@ -2618,4 +2620,4 @@ markers:
 
       ', id: KR2n0013_krp_008-bkkkrnewl250}
   back: []
-hash: sha256:3e7ec6f7f8a4bb257e0302c3fdc16fc0cf5b5ae3f81003d864d96ae590ba46d8
+hash: sha256:71514cf9953d91427277e83d28e52debf5e1b6c908be1f1347d6195607e50527

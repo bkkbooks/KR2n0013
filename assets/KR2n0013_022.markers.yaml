@@ -16,6 +16,7 @@ markers:
   - {type: variant, offset: 8, length: 1, content: 䟦, WYG: 宋趙明誠撰跋}
   - {type: substitution, offset: 8, original: 䟦, replacement: 跋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19443}}
   - {type: punctuation, offset: 12, content: (, id: KR2n0013_krp_022-bkkpn1}
+  - {type: voice, offset: 12, length: 7, name: note, id: n1}
   - {type: punctuation, offset: 14, content: /, id: KR2n0013_krp_022-bkkpn2}
   - {type: punctuation, offset: 16, content: /, id: KR2n0013_krp_022-bkkpn3}
   - {type: punctuation, offset: 18, content: /, id: KR2n0013_krp_022-bkkpn4}
@@ -888,6 +889,7 @@ markers:
   - {type: line-break, offset: 1605, content: '', id: KR2n0013_SBCK_022-6b10}
   - {type: variant, offset: 1610, length: 1, content: 所, SBCK: 􅀁}
   - {type: punctuation, offset: 1618, content: (, id: KR2n0013_krp_022-bkkpn1}
+  - {type: voice, offset: 1618, length: 16, name: note, id: n1}
   - {type: punctuation, offset: 1626, content: /, id: KR2n0013_krp_022-bkkpn2}
   - {type: variant, offset: 1631, length: 1, content: 所, SBCK: 􅀁}
   - {type: punctuation, offset: 1634, content: ), id: KR2n0013_krp_022-bkkpn3}
@@ -1691,6 +1693,7 @@ markers:
   - {type: line-break, offset: 3466, content: '', id: KR2n0013_SBCK_022-12a02}
   - {type: substitution, offset: 3466, original: 㑹, replacement: 會, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0002}}
   - {type: punctuation, offset: 3469, content: (, id: KR2n0013_krp_022-bkkpn4}
+  - {type: voice, offset: 3469, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 3471, content: /, id: KR2n0013_krp_022-bkkpn5}
   - {type: punctuation, offset: 3473, content: ), id: KR2n0013_krp_022-bkkpn6}
   - {type: variant, offset: 3481, length: 1, content: 减, WYG: 減}
@@ -1885,6 +1888,7 @@ markers:
   - {type: line-break, offset: 3885, content: '', id: KR2n0013_SBCK_022-13a05}
   - {type: punctuation, offset: 3885, content: (, id: KR2n0013_krp_022-bkkpn7}
   - {type: variant, offset: 3885, length: 25, content: 癸未十二月十三日命工吕建矦造日離海研成試茟書此甚楽, WYG: ''}
+  - {type: voice, offset: 3885, length: 25, name: note, id: n3}
   - {type: punctuation, offset: 3907, content: /, id: KR2n0013_krp_022-bkkpn8}
   - {type: substitution, offset: 3909, original: 楽, replacement: 樂, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20631}}
   - {type: punctuation, offset: 3910, content: ), id: KR2n0013_krp_022-bkkpn9}
@@ -1896,4 +1900,4 @@ markers:
 
       ', id: KR2n0013_krp_022-bkkkrnewl236}
   back: []
-hash: sha256:80c651f93b1890cc70ae24ca3a654ab3b6738f9759965a0bad30be1b31eb4a60
+hash: sha256:85e21b3ee0a8f4729f95d5109ca7707fcdca6105f377c27958e98ecf479a17fd
