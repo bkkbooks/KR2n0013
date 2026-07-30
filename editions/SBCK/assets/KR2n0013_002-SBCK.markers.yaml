@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR2n0013/SBCK/v1/markers/2
 seq: 2
 markers:
-  front:
+  body:
   - {type: 'kr:newline', offset: 0, content: '
 
       ', id: KR2n0013_SBCK_002-bkkkrnewl1}
@@ -1265,36 +1265,35 @@ markers:
 
       ', id: KR2n0013_SBCK_002-bkkkrnewl228}
   - {type: line-break, offset: 3274, content: '', id: KR2n0013_SBCK_002-11a08}
-  body:
-  - {type: 'kr:newline', offset: 0, content: '
+  - {type: 'kr:newline', offset: 3280, content: '
 
       ', id: KR2n0013_SBCK_002-bkkkrnewl1}
-  - {type: page-break, offset: 0, content: '', id: KR2n0013_SBCK_002-11b}
-  - {type: 'kr:newline', offset: 0, content: '
+  - {type: page-break, offset: 3280, content: '', id: KR2n0013_SBCK_002-11b}
+  - {type: 'kr:newline', offset: 3280, content: '
 
       ', id: KR2n0013_SBCK_002-bkkkrnewl2}
-  - {type: 'kr:newline', offset: 0, content: '
+  - {type: 'kr:newline', offset: 3280, content: '
 
       ', id: KR2n0013_SBCK_002-bkkkrnewl3}
-  - {type: line-break, offset: 0, content: '', id: KR2n0013_SBCK_002-11b01}
-  - {type: indent, offset: 0, content: 　　　　　　　　　　　, id: KR2n0013_SBCK_002-bkkind1}
-  - {type: 'kr:newline', offset: 12, content: '
+  - {type: line-break, offset: 3280, content: '', id: KR2n0013_SBCK_002-11b01}
+  - {type: indent, offset: 3280, content: 　　　　　　　　　　　, id: KR2n0013_SBCK_002-bkkind1}
+  - {type: 'kr:newline', offset: 3292, content: '
 
       ', id: KR2n0013_SBCK_002-bkkkrnewl4}
-  - {type: line-break, offset: 12, content: '', id: KR2n0013_SBCK_002-11b02}
-  - {type: indent, offset: 12, content: 　　　　　　　　　　　, id: KR2n0013_SBCK_002-bkkind2}
-  - {type: 'kr:newline', offset: 24, content: '
+  - {type: line-break, offset: 3292, content: '', id: KR2n0013_SBCK_002-11b02}
+  - {type: indent, offset: 3292, content: 　　　　　　　　　　　, id: KR2n0013_SBCK_002-bkkind2}
+  - {type: 'kr:newline', offset: 3304, content: '
 
       ', id: KR2n0013_SBCK_002-bkkkrnewl5}
-  - {type: line-break, offset: 24, content: '', id: KR2n0013_SBCK_002-11b03}
-  - {type: indent, offset: 24, content: 　　　　　　　　　　　, id: KR2n0013_SBCK_002-bkkind3}
-  - {type: 'kr:newline', offset: 36, content: '
+  - {type: line-break, offset: 3304, content: '', id: KR2n0013_SBCK_002-11b03}
+  - {type: indent, offset: 3304, content: 　　　　　　　　　　　, id: KR2n0013_SBCK_002-bkkind3}
+  - {type: 'kr:newline', offset: 3316, content: '
 
       ', id: KR2n0013_SBCK_002-bkkkrnewl6}
-  - {type: line-break, offset: 36, content: '', id: KR2n0013_SBCK_002-11b04}
-  - {type: indent, offset: 36, content: 　　　　　　　　　　　, id: KR2n0013_SBCK_002-bkkind4}
-  - {type: 'kr:newline', offset: 46, content: '
+  - {type: line-break, offset: 3316, content: '', id: KR2n0013_SBCK_002-11b04}
+  - {type: indent, offset: 3316, content: 　　　　　　　　　　　, id: KR2n0013_SBCK_002-bkkind4}
+  - {type: 'kr:newline', offset: 3326, content: '
 
       ', id: KR2n0013_SBCK_002-bkkkrnewl7}
   back: []
-hash: sha256:3f716634f31815c56ef273e8e38213a17bfae1cff6dd8cdbf1d58d6a3bb63b95
+hash: sha256:6618b14bc9c0904e2c7cb84292f6117dc9a6eb29de7afcb888d302527e70b9f3

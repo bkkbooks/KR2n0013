@@ -1,7 +1,7 @@
 canonical_identifier: bkk:krp/KR2n0013/SBCK/v1/markers/3
 seq: 3
 markers:
-  front:
+  body:
   - {type: 'kr:newline', offset: 0, content: '
 
       ', id: KR2n0013_SBCK_003-bkkkrnewl1}
@@ -1445,27 +1445,26 @@ markers:
   - {type: punctuation, offset: 4232, content: (, id: KR2n0013_SBCK_003-bkkpn474}
   - {type: 'voice:problem', offset: 4232, length: 0, id: KR2n0013_SBCK_003-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 4232}
   - {type: punctuation, offset: 4239, content: /, id: KR2n0013_SBCK_003-bkkpn475}
-  body:
-  - {type: punctuation, offset: 0, content: ), id: KR2n0013_SBCK_003-bkkpn1}
-  - {type: 'kr:newline', offset: 0, content: '
+  - {type: punctuation, offset: 4246, content: ), id: KR2n0013_SBCK_003-bkkpn1}
+  - {type: 'kr:newline', offset: 4246, content: '
 
       ', id: KR2n0013_SBCK_003-bkkkrnewl1}
-  - {type: page-break, offset: 0, content: '', id: KR2n0013_SBCK_003-12a}
-  - {type: 'kr:newline', offset: 0, content: '
+  - {type: page-break, offset: 4246, content: '', id: KR2n0013_SBCK_003-12a}
+  - {type: 'kr:newline', offset: 4246, content: '
 
       ', id: KR2n0013_SBCK_003-bkkkrnewl2}
-  - {type: 'kr:newline', offset: 0, content: '
+  - {type: 'kr:newline', offset: 4246, content: '
 
       ', id: KR2n0013_SBCK_003-bkkkrnewl3}
-  - {type: line-break, offset: 0, content: '', id: KR2n0013_SBCK_003-12a01}
-  - {type: indent, offset: 0, content: 　, id: KR2n0013_SBCK_003-bkkind1}
-  - {type: 'voice:problem', offset: 0, length: 0, id: KR2n0013_SBCK_003-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
-  - {type: 'kr:newline', offset: 6, content: '
+  - {type: line-break, offset: 4246, content: '', id: KR2n0013_SBCK_003-12a01}
+  - {type: indent, offset: 4246, content: 　, id: KR2n0013_SBCK_003-bkkind1}
+  - {type: 'voice:problem', offset: 4246, length: 0, id: KR2n0013_SBCK_003-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
+  - {type: 'kr:newline', offset: 4252, content: '
 
       ', id: KR2n0013_SBCK_003-bkkkrnewl4}
-  - {type: page-break, offset: 6, content: '', id: KR2n0013_SBCK_003-12b}
-  - {type: 'kr:newline', offset: 6, content: '
+  - {type: page-break, offset: 4252, content: '', id: KR2n0013_SBCK_003-12b}
+  - {type: 'kr:newline', offset: 4252, content: '
 
       ', id: KR2n0013_SBCK_003-bkkkrnewl5}
   back: []
-hash: sha256:4f699b0cc01b8b846dbfed1f8e3f12b3e8c91a3c96081721d170492c980d74d5
+hash: sha256:d810800b22b7a09f30ee8cb59746e3247a5ab1decbb4f900e0c98489c0ea24ba
